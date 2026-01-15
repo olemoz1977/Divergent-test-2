@@ -58,7 +58,7 @@ Tamsus fonas, kontrastingi akcentai, minimalistiniai valdikliai.
 **Iššūkiai:** Nepabaigia projektų.
 **Pavyzdys:** Startuolio įkūrėja.
 
-### 🧱 Stabilizuotoja
+### 🧱 Stabilizuotoja/-as
 **Aprašymas:** Patikima, palaikanti struktūrą.
 **Stiprybės:** Nuoseklumas.
 **Iššūkiai:** Priešinasi pokyčiams.
